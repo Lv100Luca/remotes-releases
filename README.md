@@ -1,7 +1,5 @@
 # Remotes
 
-> No stable release yet, so the download links below do not work yet. Until then, get a build from the [pre-releases](https://github.com/Lv100Luca/remotes-releases/releases).
-
 A connection manager for Windows: RDP, SSH and SQL Server connections in tabs, with all your servers in one list.
 
 - [Install](#install)
@@ -67,6 +65,8 @@ Join link for a new machine (works until 2026-12-04 09:00, or until the next lin
 
   remotes://sync/100.x.y.z?code=XXXX-XXXX-XXXX-XXXX&fp=FINGERPRINT&name=myserver
 ```
+
+Nightly: `curl -fsSL https://github.com/Lv100Luca/remotes-releases/releases/latest/download/install.sh | sudo sh -s -- --channel nightly` (Windows: `& ([scriptblock]::Create((irm https://github.com/Lv100Luca/remotes-releases/releases/latest/download/install.ps1))) -Channel nightly`) installs and follows the newest nightly or stable release.
 
 A link works for 24 hours on any number of machines. For a new one, run `remotes-sync link` on the sync server (administrator or `sudo`).
 
